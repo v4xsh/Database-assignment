@@ -1,0 +1,21 @@
+# Build output
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Submission files (not project code)
+SUBMISSION_PDF_CONTENT.md
+SUBMISSION_PDF_CONTENT.html
+
+# Maven wrapper jar
+.mvn/wrapper/maven-wrapper.jar
